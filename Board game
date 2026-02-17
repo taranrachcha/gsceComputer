@@ -1,1 +1,11 @@
-print("Hello")
+import random
+totalscore=0
+for i in range(5):
+    user=int(input("Enter a number:   "))
+    comp=random.randint(1,6)
+    if user==comp:
+        score=user+10
+    else:
+        score=user+comp
+    totalscore= totalscore+score
+    print(f"score={score}, comp={comp},totalscore={totalscore} ")
